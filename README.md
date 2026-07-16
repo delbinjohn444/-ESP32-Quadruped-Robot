@@ -3,7 +3,7 @@
 > **ESP32-Based Quadruped Walking Robot with Custom Gait Control, OLED Expressions, and Wi-Fi Web Interface**
 
 <p align="center">
-  <img src="./robot.jpg" width="700" alt="iSMART Spider">
+  <img src="robot.jpg" width="700" alt="iSMART Spider">
 </p>
 
 <p align="center">
