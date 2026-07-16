@@ -26,23 +26,6 @@ The robot features a custom walking engine, smooth servo interpolation, OLED fac
 
 ---
 
-# 🎥 Demo
-
-> *(Add your robot demonstration video or GIF here.)*
-
-Example:
-
-```
-Media/demo.gif
-```
-
-or
-
-```
-https://youtu.be/your-video-link
-```
-
----
 
 # ✨ Features
 
