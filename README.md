@@ -1,18 +1,16 @@
-# 🤖 iSMART Spider
+# 🤖 iSMART Spider robot 
 
 > **ESP32-Based Quadruped Walking Robot with Custom Gait Control, OLED Expressions, and Wi-Fi Web Interface**
 
 <p align="center">
-  <img src="robot.jpg" width="700" alt="iSMART Spider">
+  <img src="./robot.JPG" width="400" length="500 alt="iSMART Spider">
 </p>
-
 <p align="center">
 
 ![Platform](https://img.shields.io/badge/Platform-ESP32-blue)
 ![Language](https://img.shields.io/badge/Language-C++-00599C)
 ![IDE](https://img.shields.io/badge/IDE-Arduino-success)
-![Status](https://img.shields.io/badge/Status-Active%20Development-brightgreen)
-![License](https://img.shields.io/badge/License-MIT-yellow)
+
 
 </p>
 
@@ -152,17 +150,7 @@ iSMART-Spider/
 │   ├── robot.jpg
 │   └── gallery/
 │
-├── Media/
-│   ├── demo.gif
-│   └── demo.mp4
-│
-├── Documentation/
-│   ├── WiringDiagram.png
-│   ├── Architecture.pdf
-│   └── Calibration.md
-│
-├── README.md
-└── LICENSE
+
 ```
 
 ---
@@ -208,22 +196,3 @@ iSMART-Spider/
 
 ---
 
-# 👨‍💻 Author
-
-**Delbin John**
-
-B.E. Artificial Intelligence & Machine Learning
-
-Aspiring Robotics Engineer | Embedded Systems | AI | Computer Vision
-
-LinkedIn: *(Add your LinkedIn URL)*
-
-GitHub: *(Add your GitHub URL)*
-
----
-
-# ⭐ Support
-
-If you found this project interesting, consider giving it a **Star ⭐**.
-
-It helps support my work and motivates me to continue building robotics and embedded systems projects.
